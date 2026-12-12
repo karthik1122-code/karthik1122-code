@@ -1,6 +1,6 @@
 <a href="https://karthikuppari.vercel.app"><img src="assets/v2/banner.svg" width="100%" alt="Karthik Uppari. I build AI products and test them until the numbers hold up."></a>
 
-<p><img src="assets/v2/typing.svg" width="100%" alt="Right now: building TinyGPT, a GPT written from scratch in PyTorch; building evalkit, a tool that tests LLMs with error bars; shipping DocuMind, answers that cite the exact source; solving Codeforces problems every day; looking for an AI or software engineering internship."></p>
+<p><img src="assets/v2/now.svg" width="100%" alt="Right now: building TinyGPT, a GPT written from scratch in PyTorch; building evalkit, a tool that tests LLMs with error bars; shipping DocuMind, answers that cite the exact source; solving Codeforces problems every day; looking for an AI or software engineering internship."></p>
 
 <p>
 <a href="https://karthikuppari.vercel.app">Portfolio</a> &nbsp;/&nbsp;
