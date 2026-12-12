@@ -1,6 +1,6 @@
 <a href="https://karthikuppari.vercel.app"><img src="assets/v2/banner.svg" width="100%" alt="Karthik Uppari. I build AI products and test them until the numbers hold up."></a>
 
-<img src="assets/v2/typing.svg" width="100%" alt="Training a GPT from scratch on a laptop CPU. Measuring LLMs with confidence intervals. Retrieval that says not in the docs. Agents that ask a human before acting. Solving Codeforces problems every day.">
+<p><img src="assets/v2/typing.svg" width="100%" alt="Right now: training a GPT from scratch on a laptop CPU. Measuring LLMs with confidence intervals. Retrieval that says not in the docs. Agents that ask a human before acting. Solving Codeforces problems every day."></p>
 
 <p>
 <a href="https://karthikuppari.vercel.app">Portfolio</a> &nbsp;/&nbsp;
