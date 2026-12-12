@@ -2,7 +2,7 @@
 
 CS (AI/ML) student at NIAT, Hyderabad. I build AI products and test them until the numbers hold up: evaluation sets, regression gates and approval steps, not just demos.
 
-Open to internships. [Portfolio](https://karthikuppari.vercel.app) · [LinkedIn](https://www.linkedin.com/in/karthik-uppari-4005a7373) · upparikarthik505@gmail.com
+Open to internships. [Portfolio](https://karthikuppari.vercel.app) | [LinkedIn](https://www.linkedin.com/in/karthik-uppari-4005a7373) | upparikarthik505@gmail.com
 
 #### Machine learning
 
