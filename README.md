@@ -8,11 +8,15 @@
 <a href="mailto:upparikarthik505@gmail.com">upparikarthik505@gmail.com</a>
 </p>
 
-I'm a second-year CS (AI/ML) student at NIAT in Hyderabad. Most of what I build is about the step after a demo works: evaluation sets, regression gates in CI, and approval checks that make an AI feature safe to ship. Every number on the cards below comes from a command in that repo's README, so you can rerun it.
+I'm a second-year CS (AI/ML) student at NIAT in Hyderabad. Most of what I build is about the step after a demo works: evaluation sets, regression gates in CI, and approval checks that make an AI feature safe to ship. Lately that has meant going a layer down - a crash-safe storage engine in C++, and a transformer taken apart with a sparse autoencoder. Every number on the cards below comes from a command in that repo's README, so you can rerun it.
 
 ### Selected work
 
 <table>
+<tr>
+<td width="50%"><a href="https://github.com/karthik1122-code/nanoscope"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2/card-nanoscope-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v2/card-nanoscope-light.svg"><img src="assets/v2/card-nanoscope-dark.svg" width="100%" alt="nanoscope"></picture></a></td>
+<td width="50%"><a href="https://github.com/karthik1122-code/kvstore"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2/card-kvstore-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v2/card-kvstore-light.svg"><img src="assets/v2/card-kvstore-dark.svg" width="100%" alt="kvstore"></picture></a></td>
+</tr>
 <tr>
 <td width="50%"><a href="https://github.com/karthik1122-code/tinygpt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2/card-tinygpt-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v2/card-tinygpt-light.svg"><img src="assets/v2/card-tinygpt-dark.svg" width="100%" alt="tinygpt"></picture></a></td>
 <td width="50%"><a href="https://github.com/karthik1122-code/evalkit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2/card-evalkit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v2/card-evalkit-light.svg"><img src="assets/v2/card-evalkit-dark.svg" width="100%" alt="evalkit"></picture></a></td>
