@@ -36,3 +36,7 @@ Code: [Signoff](https://github.com/karthik1122-code/agentgate) · [kvstore](http
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/tool-mongodb-dark.svg"><img src="assets/v4/tool-mongodb-light.svg" height="32" alt="MongoDB"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/tool-docker-dark.svg"><img src="assets/v4/tool-docker-light.svg" height="32" alt="Docker"></picture>
 </p>
+
+### My year on GitHub
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karthik1122-code/karthik1122-code/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/karthik1122-code/karthik1122-code/output/snake.svg" width="828" alt="A snake moving across my GitHub contribution graph"></picture>
