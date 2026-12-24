@@ -1,10 +1,12 @@
-<a href="https://karthikuppari.vercel.app"><img src="assets/v3/banner.svg" width="828" alt="Karthik Uppari. I build AI products and test them until the numbers hold up."></a>
+<a href="https://karthikuppari.vercel.app"><img src="assets/v5/banner.svg" width="828" alt="Karthik Uppari. I build AI products and test them until the numbers hold up."></a>
 
 I'm a second-year CS (AI/ML) student at NIAT in Hyderabad, looking for an internship. I build something, try to break it, and publish what happened. All eight projects run live, so you can try to break them too.
 
 <p>
 <a href="https://karthikuppari.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/link-portfolio-dark.svg"><img src="assets/v4/link-portfolio-light.svg" height="42" alt="Portfolio"></picture></a>
+<a href="https://karthikuppari.vercel.app/broke/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/link-broke-dark.svg"><img src="assets/v5/link-broke-light.svg" height="42" alt="What broke, and what fixed it"></picture></a>
 <a href="https://www.linkedin.com/in/karthik-uppari-4005a7373"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/link-linkedin-dark.svg"><img src="assets/v4/link-linkedin-light.svg" height="42" alt="LinkedIn"></picture></a>
+<a href="https://x.com/karthiktests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/link-x-dark.svg"><img src="assets/v5/link-x-light.svg" height="42" alt="X"></picture></a>
 <a href="mailto:upparikarthik505@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/link-email-dark.svg"><img src="assets/v4/link-email-light.svg" height="42" alt="Email me"></picture></a>
 </p>
 
