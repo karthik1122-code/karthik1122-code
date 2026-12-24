@@ -6,7 +6,7 @@ I'm a second-year CS (AI/ML) student at NIAT in Hyderabad, looking for an intern
 <a href="https://karthikuppari.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/link-portfolio-dark.svg"><img src="assets/v4/link-portfolio-light.svg" height="42" alt="Portfolio"></picture></a>
 <a href="https://karthikuppari.vercel.app/broke/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/link-broke-dark.svg"><img src="assets/v5/link-broke-light.svg" height="42" alt="What broke, and what fixed it"></picture></a>
 <a href="https://www.linkedin.com/in/karthik-uppari-4005a7373"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/link-linkedin-dark.svg"><img src="assets/v4/link-linkedin-light.svg" height="42" alt="LinkedIn"></picture></a>
-<a href="https://x.com/karthiktests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/link-x-dark.svg"><img src="assets/v5/link-x-light.svg" height="42" alt="X"></picture></a>
+<a href="https://x.com/karthik_uppari"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/link-x-dark.svg"><img src="assets/v5/link-x-light.svg" height="42" alt="X"></picture></a>
 <a href="mailto:upparikarthik505@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/link-email-dark.svg"><img src="assets/v4/link-email-light.svg" height="42" alt="Email me"></picture></a>
 </p>
 
@@ -23,7 +23,7 @@ I'm a second-year CS (AI/ML) student at NIAT in Hyderabad, looking for an intern
 <a href="https://karthikuppari.vercel.app/work/dogear/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/dogear-dark.svg"><img src="assets/v4/dogear-light.svg" width="412" alt="Dogear: Notes that turn into tasks. 63 tests, 10 in a real browser."></picture></a>
 </p>
 
-Code: [Signoff](https://github.com/karthik1122-code/agentgate) · [kvstore](https://github.com/karthik1122-code/kvstore) · [Footnote](https://github.com/karthik1122-code/documind) · [TinyGPT](https://github.com/karthik1122-code/tinygpt) · [nanoscope](https://github.com/karthik1122-code/nanoscope) · [evalkit](https://github.com/karthik1122-code/evalkit) · [Comeback](https://github.com/karthik1122-code/recoverflow) · [Dogear](https://github.com/karthik1122-code/cognispace)
+Code: [Signoff](https://github.com/karthik1122-code/signoff) · [kvstore](https://github.com/karthik1122-code/kvstore) · [Footnote](https://github.com/karthik1122-code/footnote) · [TinyGPT](https://github.com/karthik1122-code/tinygpt) · [nanoscope](https://github.com/karthik1122-code/nanoscope) · [evalkit](https://github.com/karthik1122-code/evalkit) · [Comeback](https://github.com/karthik1122-code/comeback) · [Dogear](https://github.com/karthik1122-code/dogear)
 
 ### What I work with
 
