@@ -1,44 +1,43 @@
-<a href="https://karthikuppari.vercel.app"><img src="assets/v5/banner.svg" width="828" alt="Karthik Uppari. I build AI products and test them until the numbers hold up."></a>
+<a href="https://karthikuppari.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v6/banner-dark.svg"><img src="assets/v6/banner-light.svg" width="828" alt="Karthik Uppari. I build AI products and test them until the numbers hold up."></picture></a>
 
-I'm a second-year CS (AI/ML) student at NIAT in Hyderabad, looking for an internship. I build something, try to break it, and publish what happened. All eight projects run live, so you can try to break them too.
+I’m a second-year CS (AI/ML) student in Hyderabad, looking for an internship in AI engineering or backend. I write language models, a database and full products, then try to break them.
 
-<p>
-<a href="https://karthikuppari.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/link-portfolio-dark.svg"><img src="assets/v4/link-portfolio-light.svg" height="42" alt="Portfolio"></picture></a>
-<a href="https://karthikuppari.vercel.app/broke/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/link-broke-dark.svg"><img src="assets/v5/link-broke-light.svg" height="42" alt="What broke, and what fixed it"></picture></a>
-<a href="https://www.linkedin.com/in/karthik-uppari-4005a7373"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/link-linkedin-dark.svg"><img src="assets/v4/link-linkedin-light.svg" height="42" alt="LinkedIn"></picture></a>
-<a href="https://x.com/karthik_uppari"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/link-x-dark.svg"><img src="assets/v5/link-x-light.svg" height="42" alt="X"></picture></a>
-<a href="mailto:upparikarthik505@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/link-email-dark.svg"><img src="assets/v4/link-email-light.svg" height="42" alt="Email me"></picture></a>
-</p>
+[Portfolio](https://karthikuppari.vercel.app) · [What broke, and what fixed it](https://karthikuppari.vercel.app/broke/) · [LinkedIn](https://www.linkedin.com/in/karthik-uppari-4005a7373) · [X](https://x.com/karthik_uppari) · [upparikarthik505@gmail.com](mailto:upparikarthik505@gmail.com)
 
-### Projects
+### AI and systems
 
-<p>
-<a href="https://karthikuppari.vercel.app/work/signoff/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/signoff-dark.svg"><img src="assets/v4/signoff-light.svg" width="412" alt="Signoff: Approval checks for AI agents. 44 of 44 attacks stopped or held."></picture></a>
-<a href="https://karthikuppari.vercel.app/work/kvstore/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/kvstore-dark.svg"><img src="assets/v4/kvstore-light.svg" width="412" alt="kvstore: A crash-safe database in C++. Killed 20 times, 0 writes lost."></picture></a>
-<a href="https://karthikuppari.vercel.app/work/footnote/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/footnote-dark.svg"><img src="assets/v4/footnote-light.svg" width="412" alt="Footnote: Answers from docs, marked at the source. Right passage in top five: 91.4%."></picture></a>
-<a href="https://karthikuppari.vercel.app/work/tinygpt/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/tinygpt-dark.svg"><img src="assets/v4/tinygpt-light.svg" width="412" alt="TinyGPT: A GPT trained from scratch. 50,176 numbers, in your browser."></picture></a>
-<a href="https://karthikuppari.vercel.app/work/nanoscope/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/nanoscope-dark.svg"><img src="assets/v4/nanoscope-light.svg" width="412" alt="nanoscope: A language model, taken apart. 21 of 3,072 switches on per word."></picture></a>
-<a href="https://karthikuppari.vercel.app/work/evalkit/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/evalkit-dark.svg"><img src="assets/v4/evalkit-light.svg" width="412" alt="evalkit: Is one AI better, or just lucky. 5,000 redraws to find out."></picture></a>
-<a href="https://karthikuppari.vercel.app/work/comeback/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/comeback-dark.svg"><img src="assets/v4/comeback-light.svg" width="412" alt="Comeback: Failed payments, recovered with a person’s yes. 200 copies of a webhook, 1 record."></picture></a>
-<a href="https://karthikuppari.vercel.app/work/dogear/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/dogear-dark.svg"><img src="assets/v4/dogear-light.svg" width="412" alt="Dogear: Notes that turn into tasks. 63 tests, 10 in a real browser."></picture></a>
-</p>
+| Project | What it is | What the test showed |
+| :-- | :-- | :-- |
+| **[TinyGPT](https://github.com/karthik1122-code/tinygpt)** | A language model trained from scratch, running in your browser | Predicts held-out lines at 0.3550 bits per byte |
+| **[nanoscope](https://github.com/karthik1122-code/nanoscope)** | A small GPT taken apart to see what its parts respond to | About 21 of 3,072 switches are on for each word |
+| **[kvstore](https://github.com/karthik1122-code/kvstore)** | A crash-safe database in C++17 | Killed 20 times, 0 confirmed writes lost. 809,783 reads a second against SQLite’s 311,216 |
+| **[evalkit](https://github.com/karthik1122-code/evalkit)** | Tells a real AI improvement from a lucky one | Search added 34.6 points, range 15.4 to 53.8 |
 
-Code: [Signoff](https://github.com/karthik1122-code/signoff) · [kvstore](https://github.com/karthik1122-code/kvstore) · [Footnote](https://github.com/karthik1122-code/footnote) · [TinyGPT](https://github.com/karthik1122-code/tinygpt) · [nanoscope](https://github.com/karthik1122-code/nanoscope) · [evalkit](https://github.com/karthik1122-code/evalkit) · [Comeback](https://github.com/karthik1122-code/comeback) · [Dogear](https://github.com/karthik1122-code/dogear)
+### Open source
+
+| Project | Change | State |
+| :-- | :-- | :-- |
+| OpenTelemetry | [Tests that asyncclick tracing stays quiet when tracing is off](https://github.com/open-telemetry/opentelemetry-python-contrib/pull/5524) | Merged |
+| OpenTelemetry | [Fix a urllib3 crash on repeated Content-Length headers](https://github.com/open-telemetry/opentelemetry-python-contrib/pull/5564) | In review |
+| OpenTelemetry | [Fix the gRPC client ignoring the tracer it was given](https://github.com/open-telemetry/opentelemetry-python-contrib/pull/5563) | In review |
+| Kubeflow | [Mark an optimization job as failed when every trial failed](https://github.com/kubeflow/sdk/pull/1188) | In review |
+| Kubeflow | [Add a working directory option for local training jobs](https://github.com/kubeflow/sdk/pull/1214) | In review |
+
+### Products
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://karthikuppari.vercel.app/work/signoff/"><img src="assets/v6/signoff.webp" alt="The Signoff app"></a><br><b>Signoff</b><br>Checks every tool call an AI agent makes before it runs.<br><b>44 of 44 attacks stopped or held for a person</b><br><a href="https://karthikuppari.vercel.app/work/signoff/">How it works</a> · <a href="https://github.com/karthik1122-code/signoff">Code</a></td>
+<td width="50%" valign="top"><a href="https://karthikuppari.vercel.app/work/dogear/"><img src="assets/v6/dogear.webp" alt="The Dogear app"></a><br><b>Dogear</b><br>Fold a line in your notes and it becomes a task.<br><b>64 of 64 server and browser tests pass</b><br><a href="https://karthikuppari.vercel.app/work/dogear/">How it works</a> · <a href="https://github.com/karthik1122-code/dogear">Code</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://karthikuppari.vercel.app/work/footnote/"><img src="assets/v6/footnote.webp" alt="The Footnote app"></a><br><b>Footnote</b><br>Answers from the docs and marks the sentence it used.<br><b>15 of 15 questions the docs can’t answer were refused</b><br><a href="https://karthikuppari.vercel.app/work/footnote/">How it works</a> · <a href="https://github.com/karthik1122-code/footnote">Code</a></td>
+<td width="50%" valign="top"><a href="https://karthikuppari.vercel.app/work/comeback/"><img src="assets/v6/comeback.webp" alt="The Comeback app"></a><br><b>Comeback</b><br>Works out why a payment failed and what’s safe to do. Test mode, made-up data.<br><b>200 copies of one payment event, one record kept</b><br><a href="https://karthikuppari.vercel.app/work/comeback/">How it works</a> · <a href="https://github.com/karthik1122-code/comeback">Code</a></td>
+</tr>
+</table>
 
 ### What I work with
 
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/tool-python-dark.svg"><img src="assets/v4/tool-python-light.svg" height="32" alt="Python"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/tool-pytorch-dark.svg"><img src="assets/v4/tool-pytorch-light.svg" height="32" alt="PyTorch"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/tool-cpp-dark.svg"><img src="assets/v4/tool-cpp-light.svg" height="32" alt="C++"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/tool-javascript-dark.svg"><img src="assets/v4/tool-javascript-light.svg" height="32" alt="JavaScript"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/tool-react-dark.svg"><img src="assets/v4/tool-react-light.svg" height="32" alt="React"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/tool-nodejs-dark.svg"><img src="assets/v4/tool-nodejs-light.svg" height="32" alt="Node.js"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/tool-postgresql-dark.svg"><img src="assets/v4/tool-postgresql-light.svg" height="32" alt="PostgreSQL"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/tool-mongodb-dark.svg"><img src="assets/v4/tool-mongodb-light.svg" height="32" alt="MongoDB"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/tool-docker-dark.svg"><img src="assets/v4/tool-docker-light.svg" height="32" alt="Docker"></picture>
-</p>
-
-### My year on GitHub
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karthik1122-code/karthik1122-code/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/karthik1122-code/karthik1122-code/output/snake.svg" width="828" alt="A snake moving across my GitHub contribution graph"></picture>
+**Languages:** Python, C++, JavaScript, SQL  
+**AI:** PyTorch, transformers from scratch, RAG, evaluation, agent safety  
+**Backend and systems:** Node.js, Express, PostgreSQL, MongoDB, Docker, storage engines, crash recovery
