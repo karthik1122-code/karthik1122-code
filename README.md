@@ -6,12 +6,16 @@ I’m a second-year CS (AI/ML) student in Hyderabad, looking for an internship i
 
 ### AI and systems
 
-| Project | What it is | What the test showed |
-| :-- | :-- | :-- |
-| **[TinyGPT](https://github.com/karthik1122-code/tinygpt)** | A language model trained from scratch, running in your browser | Predicts held-out lines at 0.3550 bits per byte |
-| **[nanoscope](https://github.com/karthik1122-code/nanoscope)** | A small GPT taken apart to see what its parts respond to | About 21 of 3,072 switches are on for each word |
-| **[kvstore](https://github.com/karthik1122-code/kvstore)** | A crash-safe database in C++17 | Killed 20 times, 0 confirmed writes lost. 809,783 reads a second against SQLite’s 311,216 |
-| **[evalkit](https://github.com/karthik1122-code/evalkit)** | Tells a real AI improvement from a lucky one | Search added 34.6 points, range 15.4 to 53.8 |
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://karthikuppari.vercel.app/work/tinygpt/"><img src="assets/v6/tinygpt.webp" alt="all 50,176 weights"></a><br><b>TinyGPT</b><br>A language model trained from scratch, running in your browser.<br><b>0.3550 bits per byte on lines it never saw</b><br><sub>Picture: all 50,176 weights</sub><br><a href="https://karthikuppari.vercel.app/work/tinygpt/">How it works</a> · <a href="https://github.com/karthik1122-code/tinygpt">Code</a></td>
+<td width="50%" valign="top"><a href="https://karthikuppari.vercel.app/work/nanoscope/"><img src="assets/v6/nanoscope.webp" alt="512 of the switches"></a><br><b>nanoscope</b><br>A small GPT taken apart to see what its parts respond to.<br><b>About 21 of 3,072 switches on for each word</b><br><sub>Picture: 512 of the switches</sub><br><a href="https://karthikuppari.vercel.app/work/nanoscope/">How it works</a> · <a href="https://github.com/karthik1122-code/nanoscope">Code</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://karthikuppari.vercel.app/work/kvstore/"><img src="assets/v6/kvstore.webp" alt="a real log file, byte by byte"></a><br><b>kvstore</b><br>A crash-safe database in C++17.<br><b>Killed 20 times, 0 confirmed writes lost</b><br><sub>Picture: a real log file, byte by byte</sub><br><a href="https://karthikuppari.vercel.app/work/kvstore/">How it works</a> · <a href="https://github.com/karthik1122-code/kvstore">Code</a></td>
+<td width="50%" valign="top"><a href="https://karthikuppari.vercel.app/work/evalkit/"><img src="assets/v6/evalkit.webp" alt="5,000 redraws of one test"></a><br><b>evalkit</b><br>Tells a real AI improvement from a lucky one.<br><b>Search added 34.6 points, range 15.4 to 53.8</b><br><sub>Picture: 5,000 redraws of one test</sub><br><a href="https://karthikuppari.vercel.app/work/evalkit/">How it works</a> · <a href="https://github.com/karthik1122-code/evalkit">Code</a></td>
+</tr>
+</table>
 
 ### Open source
 
