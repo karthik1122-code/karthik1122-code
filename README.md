@@ -2,7 +2,7 @@
 
 I’m a second-year CS (AI/ML) student in Hyderabad, looking for an internship in AI engineering or backend. I write language models, a database and full products, then try to break them.
 
-[Portfolio](https://karthikuppari.vercel.app) · [What broke, and what fixed it](https://karthikuppari.vercel.app/broke/) · [LinkedIn](https://www.linkedin.com/in/karthik-uppari-4005a7373) · [X](https://x.com/karthik_uppari) · [upparikarthik505@gmail.com](mailto:upparikarthik505@gmail.com)
+[Portfolio](https://karthikuppari.vercel.app) · [What broke, and what fixed it](https://karthikuppari.vercel.app/broke/) · [LinkedIn](https://www.linkedin.com/in/karthik-uppari-4005a7373) · [upparikarthik505@gmail.com](mailto:upparikarthik505@gmail.com)
 
 ### AI and systems
 
