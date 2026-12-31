@@ -17,16 +17,6 @@ I’m a second-year CS (AI/ML) student in Hyderabad, looking for an internship i
 </tr>
 </table>
 
-### Open source
-
-| Project | Change | State |
-| :-- | :-- | :-- |
-| OpenTelemetry | [Tests that asyncclick tracing stays quiet when tracing is off](https://github.com/open-telemetry/opentelemetry-python-contrib/pull/5524) | Merged |
-| OpenTelemetry | [Fix a urllib3 crash on repeated Content-Length headers](https://github.com/open-telemetry/opentelemetry-python-contrib/pull/5564) | In review |
-| OpenTelemetry | [Fix the gRPC client ignoring the tracer it was given](https://github.com/open-telemetry/opentelemetry-python-contrib/pull/5563) | In review |
-| Kubeflow | [Mark an optimization job as failed when every trial failed](https://github.com/kubeflow/sdk/pull/1188) | In review |
-| Kubeflow | [Add a working directory option for local training jobs](https://github.com/kubeflow/sdk/pull/1214) | In review |
-
 ### Products
 
 <table>
